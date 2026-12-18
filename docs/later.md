@@ -15,3 +15,7 @@
 - [#125](https://github.com/sv-tmueller/3d-casaplazai/issues/125) Expand the furniture catalog and editable piece properties
 - [#124](https://github.com/sv-tmueller/3d-casaplazai/issues/124) Copy paste and duplicate rooms and furniture
 - [#123](https://github.com/sv-tmueller/3d-casaplazai/issues/123) Export floor plans to DXF for CAD
+- [#158](https://github.com/sv-tmueller/3d-casaplazai/issues/158) Rebuild only changed floors and measure edit latency and mesh reuse
+- [#149](https://github.com/sv-tmueller/3d-casaplazai/issues/149) Add a resizable Split view with keyboard controls and saved layout
+- [#129](https://github.com/sv-tmueller/3d-casaplazai/issues/129) Retain unfiled ideas for dimensions labels guides units furniture search floor settings and camera tours
+- [#122](https://github.com/sv-tmueller/3d-casaplazai/issues/122) Explore standalone scan import with detected walls as snap targets without requiring underlays
