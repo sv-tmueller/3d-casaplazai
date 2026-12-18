@@ -1,0 +1,17 @@
+- [#199](https://github.com/sv-tmueller/3d-casaplazai/issues/199) Audit drawing through reload and add a core journey test
+- [#198](https://github.com/sv-tmueller/3d-casaplazai/issues/198) Retire Walk mode and open older Walk links in 3D
+- [#197](https://github.com/sv-tmueller/3d-casaplazai/issues/197) Retire underlays while keeping old plans readable
+- [#196](https://github.com/sv-tmueller/3d-casaplazai/issues/196) Retire the research archive and replace references
+- [#194](https://github.com/sv-tmueller/3d-casaplazai/issues/194) Derive exterior walls and apply exterior thickness per ADR 0001
+- [#193](https://github.com/sv-tmueller/3d-casaplazai/issues/193) Restore two ADR 0001 table rows and clarify wording
+- [#159](https://github.com/sv-tmueller/3d-casaplazai/issues/159) Add a title block scale bar north arrow and PDF export across floors
+- [#156](https://github.com/sv-tmueller/3d-casaplazai/issues/156) Survey touch controls and responsive layout before splitting the work
+- [#154](https://github.com/sv-tmueller/3d-casaplazai/issues/154) Support named plans in IndexedDB with save status
+- [#153](https://github.com/sv-tmueller/3d-casaplazai/issues/153) List plan problems with navigation to affected objects
+- [#151](https://github.com/sv-tmueller/3d-casaplazai/issues/151) Add door hinge and swing controls with schema migration
+- [#150](https://github.com/sv-tmueller/3d-casaplazai/issues/150) Show furniture icons dimensions and distinct plan symbols
+- [#128](https://github.com/sv-tmueller/3d-casaplazai/issues/128) Explore progressive rendering for realistic still images
+- [#127](https://github.com/sv-tmueller/3d-casaplazai/issues/127) Explore sloped and curved walls with side materials and ceiling controls
+- [#125](https://github.com/sv-tmueller/3d-casaplazai/issues/125) Expand the furniture catalog and editable piece properties
+- [#124](https://github.com/sv-tmueller/3d-casaplazai/issues/124) Copy paste and duplicate rooms and furniture
+- [#123](https://github.com/sv-tmueller/3d-casaplazai/issues/123) Export floor plans to DXF for CAD
