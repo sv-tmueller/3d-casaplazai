@@ -60,9 +60,10 @@ running `npm run e2e` side by side never collide. Create each plan worktree from
   covered by `tests/unit/fixtures.spec.ts`.
 - Keep the milestone PR in draft until the tester passes it and the reviewer approves.
 
-Claude Code and Codex use the local flow below by default. Keep the project
-rules, safety gates and checks above. Use the legacy issue workflow only
-when Thomas explicitly requests it. Keep GitHub settings and CI unchanged.
+In Claude Code invoke `/orchestrai:tm-advisor`. In Codex select
+`orchestrai:tm-advisor`. Both hosts use the local flow below. Keep the
+project rules, safety gates and checks above. Keep GitHub settings and CI
+unchanged.
 
 ## Local flow
 
